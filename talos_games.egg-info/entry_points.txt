@@ -1,0 +1,2 @@
+[console_scripts]
+talos-games = talos.__main__:main
